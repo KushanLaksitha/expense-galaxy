@@ -1,0 +1,13 @@
+# Expense Galaxy - Requirements
+# Install with: pip install -r requirements.txt
+
+# Core Framework
+kivy==2.3.0
+kivymd==1.2.0
+
+# Database
+mysql-connector-python==8.2.0
+
+# Additional Dependencies
+pillow==10.2.0
+docutils==0.20.1
